@@ -6,6 +6,7 @@ autoware_package()
 
 ament_auto_add_library(${PROJECT_NAME} SHARED
   "src/backtrace.cpp"
+  "src/get_package_share_path.cpp"
 )
 
 if(BUILD_TESTING)
@@ -13,4 +14,4 @@ if(BUILD_TESTING)
   ament_auto_add_gtest(test_${PROJECT_NAME} ${test_files})
 endif()
 
-ament_auto_package()
+autoware_ament_auto_package(EXPORT_LIBRARY_TARGETS)
