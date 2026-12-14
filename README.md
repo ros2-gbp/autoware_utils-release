@@ -1,3 +1,39 @@
+## autoware_utils (humble) - 1.12.0-1
+
+The packages in the `autoware_utils` repository were released into the `humble` distro by running `/usr/bin/bloom-release --rosdistro humble --track humble autoware_utils` on `Mon, 14 Dec 2026 07:57:24 -0000`
+
+These packages were released:
+- `autoware_utils`
+- `autoware_utils_debug`
+- `autoware_utils_diagnostics`
+- `autoware_utils_geometry`
+- `autoware_utils_launch`
+- `autoware_utils_logging`
+- `autoware_utils_math`
+- `autoware_utils_pcl`
+- `autoware_utils_rclcpp`
+- `autoware_utils_system`
+- `autoware_utils_tf`
+- `autoware_utils_uuid`
+- `autoware_utils_visualization`
+
+Version of package(s) in repository `autoware_utils`:
+
+- upstream repository: https://github.com/autowarefoundation/autoware_utils.git
+- release repository: https://github.com/ros2-gbp/autoware_utils-release.git
+- rosdistro version: `1.9.0-1`
+- old version: `1.9.0-1`
+- new version: `1.12.0-1`
+
+Versions of tools used:
+
+- bloom version: `0.14.4`
+- catkin_pkg version: `1.1.1`
+- rosdep version: `0.27.0`
+- rosdistro version: `1.1.0`
+- vcstools version: `0.1.42`
+
+
 ## autoware_utils (jazzy) - 1.9.0-1
 
 The packages in the `autoware_utils` repository were released into the `jazzy` distro by running `/usr/bin/bloom-release --rosdistro jazzy --track jazzy autoware_utils` on `Fri, 31 Jul 2026 09:55:50 -0000`
