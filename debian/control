@@ -1,0 +1,12 @@
+Source: ros-humble-autoware-utils-launch
+Section: misc
+Priority: optional
+Maintainer: "Takagi, Isamu" <isamu.takagi@tier4.jp>
+Build-Depends: debhelper (>= 9.0.0), python3-pytest <!nocheck>, ros-humble-ament-copyright <!nocheck>, ros-humble-ament-pep257 <!nocheck>, ros-humble-ros-workspace, python3-all, python3-setuptools, dh-python
+Homepage: https://index.ros.org/p/autoware_utils_launch/#humble
+Standards-Version: 3.9.2
+
+Package: ros-humble-autoware-utils-launch
+Architecture: any
+Depends: ${python3:Depends}, ${misc:Depends}, python3-yaml, ros-humble-launch, ros-humble-launch-ros, ros-humble-ros-workspace
+Description: The autoware_utils_launch package
